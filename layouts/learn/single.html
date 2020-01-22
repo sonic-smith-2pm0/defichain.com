@@ -50,7 +50,7 @@
         </div>
       </div>
       {{ range $index, $faq := $.Param "content.sections.faq.faq_list" }}
-      <div class="faq-q{{ with eq $index 0 }} active{{ end }} container-fluid">
+      <div class="collapsible-head{{ with eq $index 0 }} active{{ end }} container-fluid">
         <div class="row">
           <div class="col col-ul-6 offset-ul-1">
             <div class="toggle">
@@ -61,7 +61,7 @@
           </div>
         </div>
       </div>
-      <div class="faq-a container-flushed">
+      <div class="collapsible-content container-flushed">
         <div class="row">
           <div class="col col-ul-6 offset-ul-1">
             {{ $faq.a }}
