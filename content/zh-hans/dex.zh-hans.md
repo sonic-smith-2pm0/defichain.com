@@ -3,7 +3,7 @@ title: DEX
 type: dex
 long_title: DEX上互换，流动性挖矿，钱包。适用于Windows，macOS和Linux
 aliases:
-  - /app/
+  - /zh-hans/app/
 cta_to: 更多
 menu:
   main:
