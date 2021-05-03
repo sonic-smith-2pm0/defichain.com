@@ -111,10 +111,6 @@ content:
           github: https://github.com/fullstackninja864
           username: fullstackninja864
           city: Pune, India
-        - name: saurabh391
-          github: https://github.com/saurabh391
-          username: saurabh391
-          city: Indore, India
         - name: Peter Bushnell
           github: https://github.com/Bushstar
           username: Bushstar
@@ -134,7 +130,7 @@ content:
         - name: JJ Adonis
           github: https://github.com/thedoublejay
           username: thedoublejay
-          city: Singapore
+          city: Philippines
         - name: Bella Chew
           github: https://github.com/izzycsy
           username: izzycsy
