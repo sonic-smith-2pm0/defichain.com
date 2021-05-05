@@ -1,12 +1,12 @@
 ---
-title: DeFiChain app how-to
+title: 遞飛鏈程序入門指南
 type: article
 long_title: A step-by-step guide to using and installing the DeFiChain app.
 cta_to: Read
 meta:
   description: A step-by-step guide to using and installing the DeFiChain app.
   og:
-    title: DeFiChain app how-to
+    title: 遞飛鏈程序入門指南
     description: A step-by-step guide to using and installing the DeFiChain app.
     site_name: DeFiChain
     image: /img/og/ogimage_en.png
@@ -16,201 +16,201 @@ content:
   sections:
     hero:
       name: hero
-      headline: DeFiChain app how-to.
-      subhead: A step-by-step guide.
+      headline: 遞飛鏈程序入門指南
+      subhead: 分步指南。
 ---
 
-## Download the app
+## 下載程序
 
-Download the latest app from the [downloads](/downloads) page.
+到[下載區](/downloads)下載最新版本。
 
-## Minimum requirements
+## 最低配置要求
 
-| Requirement | Minimum Required |
+| 要求 | 最低配置要求 |
 |-|-|
-| Memory | 4GB |
-| OS | macOS 10.14, Windows 10, Ubuntu LTS 18 and above |
+| 存儲空間 | 4GB |
+| 操作系統 | macOS 10.14, Windows 10, Ubuntu LTS 18+ |
 
-## Installing on macOS
+## macOS上安裝
 
-### Step 1: Installation
+### 步驟一：安裝
 
-Open the downloaded image **DeFi-Wallet-<version>.dmg**. In the Finder window that pops up, drag the DeFi Wallet on the left, on to the Applications directory shortcut on the right.
+下載後請打開 **DeFi-Wallet-<version>.dmg**。在訪達窗口中，將左側的DeFi Wallet拉到右側的程序目錄。
 
 <p><img src="/img/guides/installing-defi-app/drag-to-install.png" srcset="/img/guides/installing-defi-app/drag-to-install.png 1x, /img/guides/installing-defi-app/drag-to-install@2x.png 2x"></p>
 
-### Step 2: Dealing with macOS security prompt when opening the app
+### 步驟二：打開應用程序時處理macOS安全提示
 
-Open the app. The first time you open the DeFi app, you will be presented with a security prompt. Press OK to dismiss it.
+當您第一次打開遞飛鏈程序，窗口會顯示安全提示，確認後他會關閉。
 
 <p><img src="/img/guides/installing-defi-app/macos-security-prompt.png" srcset="/img/guides/installing-defi-app/macos-security-prompt.png 1x, /img/guides/installing-defi-app/macos-security-prompt@2x.png 2x"></p>
 
-\**You will see this security prompt with early unsigned releases of the app. In future releases signed with Apple, you will not see security prompts. For now, please follow step 3 for a workaround.*
+\**早期版本會顯示安全提示。未來版本會加蘋果代碼簽名，就不會有安全提示。*
 
-### Step 3: Bypass security prompt
+### 步驟三：繞過安全提示
 
-\**Only open the app this way if you are sure you have downloaded DeFi app from an official source. DeFi app is currently only available on the [official website](https://defichain.com/) and [DeFiChain’s GitHub](https://github.com/DeFiCh/app/releases).*
+\**請再次確認您下載的程序是來自[遞飛鏈官網](https://defichain.com/)或[GitHub的遞飛鏈程序](https://github.com/DeFiCh/app/releases)，免遭惡意軟件侵害。只有這兩個來源才是正版。*
 
-Go to **System Preferences** and click on **Security & Privacy**.
+到**系統偏**好設定內選**安全性與隱私**。
 
 <p><img src="/img/guides/installing-defi-app/system-preferences.png" srcset="/img/guides/installing-defi-app/system-preferences.png 1x, /img/guides/installing-defi-app/system-preferences@2x.png 2x"></p>
 
-Then click on the **Open Anyway**.
+允許並打開**程序**。
 
 <p><img src="/img/guides/installing-defi-app/open-anyway-a.png" srcset="/img/guides/installing-defi-app/open-anyway-a.png 1x, /img/guides/installing-defi-app/open-anyway-a@2x.png 2x"></p>
 
-Click **Open** on the confirmation popup.
+請確認**開啓**。
 
 <p><img src="/img/guides/installing-defi-app/open-anyway-b.png" srcset="/img/guides/installing-defi-app/open-anyway-b.png 1x, /img/guides/installing-defi-app/open-anyway-b@2x.png 2x"></p>
 
-DeFi app will launch automatically when the installation is complete.
+遞飛鏈程序安裝後會自動打開。
 
-## Installing on Windows
+## Windows上安裝
 
-### Step 1: Installation
+### 步驟一：安裝
 
-Double click on the downloaded file.
+點開下載文件。
 
-### Step 2: Windows security prompt
+### 步驟二：Windows安全提示
 
-If this is the first time you are installing the DeFi app, the installer may present you with a security prompt as shown. Click **More info**.
+如果這是您首次安裝遞飛鏈程序，安裝程序可能會向您顯示安全提示，如圖所示。點擊**更多信息**。
 
-\**Microsoft Windows SmartScreen may flag newly uploaded files that have not built up a long enough history.*
+\**微軟Windows SmartScreen可能會標記尚未建立足夠長的曆史記錄的新上載的文件。*
 
 ![Image](https://i.imgur.com/CUmfPMS.png)
 
-### Step 3: Bypass Windows security prompt
+### 步驟三: 繞過微軟安全提示
 
-Click **Run anyway** to begin installation.
+點選**進行**。
 
 ![Image](https://i.imgur.com/S7SFwms.png)
 
-DeFi app will launch automatically when the installation is complete.
+安裝完成後，遞飛鏈程序將自動啓動。
 
-## Installing on Linux using AppImage
+## 在Linux系統上使用AppImage安裝
 
-Please ensure you have enabled the **Allow executing file as program** option for the download file.
+請確認下載文件啓用了**允許將程序作為程序執行文件**選項。
 
 ![Image](https://i.imgur.com/TU3ggCU.png)
 
-You can now open DeFi app.
+您現在可運用遞飛鏈程序。
 
-## Installing on Linux using Debian
+## 在Linux系統上使用Debian安裝
 
-You can choose to either install DeFi app as a GUI tool or command line tool.
+您可以選GUI工具或命令行工具來安裝遞飛鏈程序。
 
-### Using Software Center
+### 使用軟件中心
 
-The simplest method is to use Software Center in Ubuntu. Simply navigate to the folder (usually *Downloads* folder)  containing the downloaded **.deb** file and open it.
+最簡單的方法是在Ubuntu中使用軟件中心。請進入文件夾中的 **.deb**文件 (通常是在*下載*文件夾)。
 
-### Install .deb files in command line using dpkg
+### 在命令行使用dpkg來安裝 .deb文件
 
-If you want to install **deb** packages using the command line, you can use either the `apt` command or the `dpkg` command.
+如果您想使用命令行進行 **deb** 文件安裝，您可選擇用`apt`命令或`dpkg`命令。
 
 ```
 sudo apt install PATH_TO_DEB_FILE
 ```
 
-or
+或
 
 ```
 sudo dpkg -i PATH_TO_DEB_FILE
 ```
 
 
-You can now open DeFi app.
+您現在可開啓遞飛鏈程序。
 
 ---
 
-## Using the wallet
+## 使用錢包
 
-### The wallet interface
+### 錢包介面
 
 <p><img src="/img/guides/installing-defi-app/wallets.png" srcset="/img/guides/installing-defi-app/wallets.png 1x, /img/guides/installing-defi-app/wallets@2x.png 2x"></p>
 
-#### Sidebar main navigation
+#### 側邊攔主導覽
 
-- **Wallets** tab: Send and receive funds, and view transactions
-- **Liquidity** tab: Add and remove liquidity, and viewing APR of your liquidity
-- **DEX** tab: Swap between wrapped BTC/ETH/USDT and DFI
-- **Tokens** tab: View community-verified DST (DeFi Standard tokens) and create your own
-- **Blockchain** tab: A built-in mini block explorer to examine the blockchain
-- **Masternodes** tab: View a list of masternodes and create your own
+- **錢包**標簽頁: 發送和接收資金，和查看交易。
+- **流動性池**標簽頁: 加入或移除和查看您流動資産的年利率。
+- **DEX**標簽頁: 交換DFI和ETH/BTC/USDT挂鈎的代幣。
+- **代幣**標簽頁: 審查遞飛鏈社區驗證的DST(規格性代幣)和創立自己的DST。
+- **遞飛鏈**標簽頁: 內建迷你區塊浏覽器來查看遞飛鏈。
+- **主節點**標簽頁。
 
-#### Sidebar sub navigation
+#### 測攔主導覽
 
-- **Console**: Run DeFiChain CLI commands
-- **Help**: Help options
-- **Settings**: Switch between Main and Test net, language and other settings
+- **控制台**
+- **救我**: 求救選項。
+- **設定**: 切換主網和測試網，語言和其他設置。
 
-### Opening a wallet
+### 打開錢包
 
-Switch to the **Wallets** tab, choose a wallet e.g. DFI.
+切換到**錢包**標簽頁，選您要的錢包(如: DFI)
 
 <p><img src="/img/guides/installing-defi-app/wallets-choose.png" srcset="/img/guides/installing-defi-app/wallets-choose.png 1x, /img/guides/installing-defi-app/wallets-choose@2x.png 2x"></p>
 
-### Sending funds
+### 發送資金
 
-#### Step 1
+#### 步驟一
 
-Within a wallet, click on **Send**.
+在錢包內點選**發送**。
 
 <p><img src="/img/guides/installing-defi-app/wallet-send.png" srcset="/img/guides/installing-defi-app/wallet-send.png 1x, /img/guides/installing-defi-app/wallet-send@2x.png 2x"></p>
 
-#### Step 2
+#### 步驟二
 
-Enter the **Amount** and, the **To address** to send to. Yu can also enter an address using QR code scanner feature next to the address field. Press **CONTINUE** when you are ready.
+輸入**金額**和**發送地址**。您也可掃一掃地址欄中的掃描選項。輸入好之後請按**繼續**。
 
 <p><img src="/img/guides/installing-defi-app/wallet-send1.png" srcset="/img/guides/installing-defi-app/wallet-send1.png 1x, /img/guides/installing-defi-app/wallet-send1@2x.png 2x"></p>
 
-#### Step 3
+#### 步驟三
 
-Review the **Amount** and **To address** and verify they are correct. The **COMPLETE SEND** button is disabled for a few seconds to protect you from accidental sending.
+再次確認**金額**和**收方地址**正確無誤。確認**發送按鈕**禁用幾秒鍾，以防止錯誤發送。
 
 <p><img src="/img/guides/installing-defi-app/wallet-send2.png" srcset="/img/guides/installing-defi-app/wallet-send2.png 1x, /img/guides/installing-defi-app/wallet-send2@2x.png 2x"></p>
 
-Click **COMPLETE SEND** to confirm sending.
+點選**確認發送**。
 
 <p><img src="/img/guides/installing-defi-app/wallet-send3.png" srcset="/img/guides/installing-defi-app/wallet-send3.png 1x, /img/guides/installing-defi-app/wallet-send3@2x.png 2x"></p>
 
-#### Step 4
+#### 步驟四
 
-After the transaction is complete, press **BACK TO WALLET** to return to the wallet.
+交易完成後，請按**返回錢包**。
 
 <p><img src="/img/guides/installing-defi-app/wallet-send4.png" srcset="/img/guides/installing-defi-app/wallet-send4.png 1x, /img/guides/installing-defi-app/wallet-send4@2x.png 2x"></p>
 
-You should see your latest transaction in the list of **Transactions** in your wallet.
+您可在錢包內的**交易列表**中看到最新交易。
 
 ---
 
-### Receiving funds
+### 接收資金
 
-#### Step 1
+#### 步驟一
 
-Within a selected wallet, click **RECEIVE**.
+錢包選好後請按**接收**。
 
 <img src="/img/guides/installing-defi-app/wallet-receive.png" srcset="/img/guides/installing-defi-app/wallet-receive.png 1x, /img/guides/installing-defi-app/wallet-receive@2x.png 2x">
 
-Then click **NEW ADDRESS** to create a new receiving address.
+接著請按**新地址**來創建新的接收地址。
 
 <img src="/img/guides/installing-defi-app/wallet-receive1.png" srcset="/img/guides/installing-defi-app/wallet-receive1.png 1x, /img/guides/installing-defi-app/wallet-receive1@2x.png 2x">
 
-#### Step 2
+#### 步驟二
 
-Fill out the information and give your address a meaningful label. Then click **CREATE**.
+填進您的資訊，並給您的新地址貼上個名稱。接著請按**創建**。
 
 <img src="/img/guides/installing-defi-app/wallet-receive2.png" srcset="/img/guides/installing-defi-app/wallet-receive2.png 1x, /img/guides/installing-defi-app/wallet-receive2@2x.png 2x">
 
-#### Step 3
+#### 步驟三
 
-The new receive address you have just created will appear in your list of recive addresses.
+您剛剛創建的新地址將出現在您的接收地址列表中。
 
 <img src="/img/guides/installing-defi-app/wallet-receive3.png" srcset="/img/guides/installing-defi-app/wallet-receive3.png 1x, /img/guides/installing-defi-app/wallet-receive3@2x.png 2x">
 
-Click the **QR code** button to bring up a QR code of the address.
+按**二維條碼**顯示地址二維條碼。
 
 <img src="/img/guides/installing-defi-app/wallet-receive4.png" srcset="/img/guides/installing-defi-app/wallet-receive4.png 1x, /img/guides/installing-defi-app/wallet-receive4@2x.png 2x">
 
-Click the **copy address** button to copy the address to your system clipboard.
+按**複制地址**將地址複制到系統剪貼版。
 
 <img src="/img/guides/installing-defi-app/wallet-receive5.png" srcset="/img/guides/installing-defi-app/wallet-receive5.png 1x, /img/guides/installing-defi-app/wallet-receive5@2x.png 2x">
